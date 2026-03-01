@@ -1,0 +1,389 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Financial Services | Stock Broker | Insurance | PMS | AIF | Mutual Fund</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #0d47a1;
+            --accent: #00c853;
+            --light: #f8f9fa;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 120px 0 80px;
+        }
+        
+        .service-card {
+            transition: all 0.3s;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+        }
+        
+        .btn-accent:hover {
+            background: #00a844;
+            color: white;
+        }
+        
+        .stats-section {
+            background: var(--primary);
+            color: white;
+            padding: 50px 0;
+        }
+        
+        .feature-box {
+            padding: 30px;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            height: 100%;
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .footer {
+            background: #1a1a2e;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer a {
+            color: #bbb;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: white;
+        }
+        
+        .service-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: var(--accent);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">
+            <i class="fas fa-chart-line text-primary me-2"></i>
+            <span style="color: var(--primary);">Prime</span><span style="color: var(--accent);">Financial</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#contact">Contact</a></li>
+                <li class="nav-item ms-2">
+                    <a class="btn btn-outline-primary rounded-pill px-4" href="#">Login</a>
+                </li>
+                <li class="nav-item ms-2">
+                    <a class="btn btn-accent rounded-pill px-4" href="#open-account">Open Account</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <span class="service-badge">SEBI Registered</span>
+                <h1 class="display-3 fw-bold mb-4">Your Complete Financial Partner</h1>
+                <p class="lead mb-4 fs-5">Trusted by 10,000+ investors for Stock Market, Insurance, Bonds, PMS, AIF & Mutual Funds</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#open-account" class="btn btn-light btn-lg rounded-pill px-4">
+                        <i class="fas fa-user-plus me-2"></i>Open Free Account
+                    </a>
+                    <a href="#services" class="btn btn-outline-light btn-lg rounded-pill px-4">
+                        Explore Services<i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                <div class="mt-4">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_the_National_Stock_Exchange_of_India.svg" height="30" class="me-3" alt="NSE">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/BSE_logo.svg" height="30" alt="BSE">
+                </div>
+            </div>
+            <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                <div class="bg-white rounded-3 p-4 shadow-lg">
+                    <h5 class="text-dark mb-3">Quick Investment</h5>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Mobile Number">
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-select">
+                                <option>Select Service</option>
+                                <option>Stock Market</option>
+                                <option>Mutual Funds</option>
+                                <option>Insurance</option>
+                                <option>PMS</option>
+                                <option>AIF</option>
+                                <option>Bonds</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-accent w-100">Get Started</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-6 col-md-3 mb-3">
+                <h2 class="fw-bold fs-1">10K+</h2>
+                <p class="mb-0">Happy Clients</p>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <h2 class="fw-bold fs-1">₹500Cr+</h2>
+                <p class="mb-0">Assets Under Management</p>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <h2 class="fw-bold fs-1">25+</h2>
+                <p class="mb-0">Years Experience</p>
+            </div>
+            <div class="col-6 col-md-3 mb-3">
+                <h2 class="fw-bold fs-1">100+</h2>
+                <p class="mb-0">Research Experts</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-5" style="background: var(--light);">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold fs-2">Our Financial Services</h2>
+            <p class="text-muted">Comprehensive investment solutions under one roof</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Stock Market -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Stock Market</h4>
+                    <p class="text-muted">Equity delivery, intraday, F&O, currency trading with real-time quotes and lowest brokerage.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Equity Trading</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Derivatives</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Currency Trading</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Insurance -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Insurance</h4>
+                    <p class="text-muted">Complete insurance solutions to protect your family's future and assets.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Life Insurance</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Health Insurance</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Motor Insurance</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Bonds -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h4>Bonds & Fixed Income</h4>
+                    <p class="text-muted">Safe and secure investment options with guaranteed returns.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Corporate Bonds</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Government Securities</li>
+                        <li><i class="fas fa-check text-success me-2"></i>NCDs</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- PMS -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h4>PMS</h4>
+                    <p class="text-muted">Professional portfolio management with customized investment strategies.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Discretionary PMS</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Non-Discretionary</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Advisory Services</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- AIF -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h4>AIF</h4>
+                    <p class="text-muted">Alternative investment funds for sophisticated investors.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Private Equity</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Venture Capital</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Hedge Funds</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Mutual Funds -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card service-card h-100 p-4 text-center">
+                    <div class="service-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h4>Mutual Funds</h4>
+                    <p class="text-muted">Expert mutual fund selection across all categories for every goal.</p>
+                    <ul class="list-unstyled text-start mx-3">
+                        <li><i class="fas fa-check text-success me-2"></i>Equity Funds</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Debt Funds</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Tax Saving (ELSS)</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline-primary rounded-pill mt-3">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section id="about" class="py-5">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold fs-2">Why Choose Prime Financial?</h2>
+            <p class="text-muted">Your success is our priority</p>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h5>SEBI Registered</h5>
+                    <p class="text-muted mb-0">Fully compliant with all regulatory requirements</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h5>24/7 Support</h5>
+                    <p class="text-muted mb-0">Dedicated relationship managers always available</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h5>Advanced Platform</h5>
+                    <p class="text-muted mb-0">Web, mobile & desktop trading applications</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h5>Lowest Brokerage</h5>
+                    <p class="text-muted mb-0">Transparent pricing with no hidden charges</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Open Account Section -->
+<section id="open-account" class="py-5" style="background: linear-gradient(135deg, var(--primary), var(--secondary));">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center text-white">
+                <h2 class="fw-bold mb-3">Start Your Investment Journey Today</h2>
+                <p class="mb-4">Open a free demat account and get started with as low as
+                    ₹100. No paperwork, 100% online process.</p>
